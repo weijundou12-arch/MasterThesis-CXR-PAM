@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "Report-supervised Patch MIL for Chest X-ray localisation"
+message: "If you use this engineering repository, please cite the associated master's thesis."
+type: software
+authors:
+  - family-names: Dou
+    given-names: Weijun
+    orcid: ""
+repository-code: "https://github.com/weijundou12-arch/MasterThesis-CXR-PAM"
+license: MIT
+keywords:
+  - chest X-ray
+  - weak supervision
+  - multiple instance learning
+  - localisation
+  - BiomedCLIP
